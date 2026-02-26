@@ -29,7 +29,10 @@
   "name": "api_app",
   "version": "1.0.0",
   "scripts": {
-    "start": "cds-serve"
+    "start": "cds-serve",
+    "watch": "cds watch",
+    "build": "mbt build -t gen --mtar api_app.mtar",
+    "deploy": "cf deploy gen/api_app.mtar"
   },
   "private": true
 }
